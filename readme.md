@@ -36,6 +36,7 @@ Run electron's script
  - OR gate
  - NOR gate
  - adder
-
+ - multiplexer
+ 
 ### TODO
  - grouping circuit's part 
