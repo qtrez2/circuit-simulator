@@ -4,14 +4,6 @@
 Circuit simulator that can be run in browser, made with electron
 
 ## installation
-### 
-Install dependencies
-
-`npm run install`
-
-Run electron's script
-
-`npm run start`
 
 ### Features
 - moving canvas by holding left mouse button and moving mouse
@@ -19,6 +11,7 @@ Run electron's script
 - placing wires, PNP and NPN transistors, resistors, switches, Cathode (-voltage) and Anode (+Voltage)
 - start point of wire is aliged when is near to other wire
 - by pressing control when placing new element we can align to element that was hovered when ctrl button was pressed
+- mirror element by V key and K key
 - exporting circuit
 - importing circuit
 - simulation
@@ -31,7 +24,7 @@ Run electron's script
  - PNP witch switch 
  - NPN with switch
  - Sziklai circuit
- - flip-flop 
+ - flip-flop (https://www.youtube.com/watch?v=EVwfBiBGdWk)
  - AND gate
  - OR gate
  - NOR gate
