@@ -5052,8 +5052,10 @@ function zoomElements(elements,ratio,ev){
 
 }
 
-canvas.addEventListener("mousewheel", (ev)=>{
-
+canvas.addEventListener("wheel", (ev)=>{
+    
+    console.log("wheel")
+    
     if(ev.wheelDelta>0){
 
         zoom*=1.1;
