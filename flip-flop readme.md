@@ -23,7 +23,7 @@ Teraz kiedy linia 2 jest w napięciu ujemnym otwiera tranzystor PNP (T2) - L2 pr
 Kiedy tranzystor T2 jest otwarty jego złącze emiter-kolektor znajduje się w napięciu ujemnym, które jest przyłączone do bazy tranzystora T3 - to pozwala otworzyć tranzystor NPN (T3).
 
 
-![Circuit preview](/inverter+sziklai 2.png "Circuit preview.")
+![Circuit preview](/inverter+sziklai_2.png "Circuit preview.")
 
 Teraz switchem sterujemy pośrednio tranzystorem T3.
 
