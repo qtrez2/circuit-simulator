@@ -24,7 +24,7 @@ Circuit simulator that can be run in browser, made with electron
  - PNP witch switch 
  - NPN with switch
  - Sziklai circuit
- - flip-flop (https://www.youtube.com/watch?v=EVwfBiBGdWk)
+ - flip-flop (https://www.youtube.com/watch?v=EVwfBiBGdWk) [opis schemat](https://github.com/qtrez2/circuit-simulator/blob/main/flip-flop%20readme.md)
  - AND gate
  - OR gate
  - NOR gate
