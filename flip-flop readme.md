@@ -6,7 +6,7 @@
 Kiedy switch jest otwarty linia pierwsza (L1 na powyższym obrazku) oraz linia 2 (L2 na obrazku) są pod napięciem ujemnym. Linia jest wtedy podświetlona na niebiesko.
 
 
-![Circuit preview](/switch zamknięty.png "Circuit preview.")
+![Circuit preview](/switch_zamkniety.png "Circuit preview.")
 
 Kiedy nastąpi zamknięcie switcha zostanie włączony tranzystor. To sprawi że napięcie zgromadzone przed rezystorem drugim (R2 na obrazku) znajdzie ujście przez włączony tranzystor. 
 Prąd popłynie ze źródła - z napięcia ujemnego, przez rezystor nr 1 (R1 na obrazku) i przez otwarte złącze kolektor-emiter tranzystora znajdzie ujście w napięciu dodatnim, a więc pominie rezystor nr 2 (R2 na obrazku).
