@@ -1,7 +1,7 @@
 
 
 
-![Circuit preview](/switch otwarty.png "Circuit preview.")
+![Circuit preview](/switch_otwarty.png "Circuit preview.")
 
 Kiedy switch jest otwarty linia pierwsza (L1 na powyższym obrazku) oraz linia 2 (L2 na obrazku) są pod napięciem ujemnym. Linia jest wtedy podświetlona na niebiesko.
 
