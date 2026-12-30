@@ -2197,19 +2197,23 @@ function Wire(ptstart = null,ptend = null){
         else{
 
             if(minus == true){
+                ctx.lineWidth = 3;
                 ctx.strokeStyle = "blue";
             }
             else if(plus == true){
+                ctx.lineWidth = 3;
                 ctx.strokeStyle = "red";
             }
             else{
+                ctx.lineWidth = 1;
                 ctx.strokeStyle = "black";
             }
 
         }
-
+    
         ctx.stroke();
-
+        
+        ctx.lineWidth = 1;
         ctx.strokeStyle = "black";
 
 
