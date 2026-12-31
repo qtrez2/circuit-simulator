@@ -31,13 +31,13 @@ Teraz switchem sterujemy pośrednio tranzystorem T3.
 ![Circuit preview](/lustro.png "Circuit preview.")
 
 W kolejnym kroku stworzymy odbicie lustrzane wszystkich trzech tranzystorów, czterech rezystorów i switcha.
-Tak więc odpowiednio T1 to T1`  ,  T2 to T2`  ,   T3 to T3`
+Tak więc odpowiednio T1 to T1'  ,  T2 to T2'  ,   T3 to T3'
 
 ![Circuit preview](/krzyz.png "Circuit preview.")
 ![Circuit preview](/krzyz2.png "Circuit preview.")
 
-W kolejnym kroku podłączyliśmy na krzyż obie części lustrzanego odbicia. Ten układ odpowiedzialny jest już za zapamiętywanie swojego stanu. T3 ma za zadanie odłączać T3`, natomiast T3` ma za zadanie odłącząć (vice-versa) tranzystor T3, w zależności który z tych tranzystorów jest włączony to ten drugi jest wyłączony.
-T3 (albo T3` jeśli układ jest w przeciwnym stanie) jest podłączony do bazy T1 (albo T1`) która działa jak wcześniej wspomniany negator to znaczy rozłączą przeciwny tranzystor.
+W kolejnym kroku podłączyliśmy na krzyż obie części lustrzanego odbicia. Ten układ odpowiedzialny jest już za zapamiętywanie swojego stanu. T3 ma za zadanie odłączać T3', natomiast T3' ma za zadanie odłącząć (vice-versa) tranzystor T3, w zależności który z tych tranzystorów jest włączony to ten drugi jest wyłączony.
+T3 (albo T3' jeśli układ jest w przeciwnym stanie) jest podłączony do bazy T1 (albo T1') która działa jak wcześniej wspomniany negator to znaczy rozłączą przeciwny tranzystor.
 
 Jeśli chcemy zmienić stan układu to robimy to za pomocą switcha. Można zauważyć że switch odpowiedzialny za rozłączanie może zadziałać jako przycisk monostabilny, czyli jeśli wrócimy przyciskiem do swojej wcześniejszej pozycji to układ zapamięta swój stan i przycisk nie będzie już nic robił. Można w symulatorze zaimportować flip-flop.txt i samemu się przekonać jak to działa.
 
