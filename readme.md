@@ -46,7 +46,7 @@ Kiedy switch jest otwarty linia pierwsza (L1 na powyższym obrazku) oraz linia 2
 Kiedy nastąpi zamknięcie switcha zostanie włączony tranzystor. To sprawi że napięcie zgromadzone przed rezystorem drugim (R2 na obrazku) znajdzie ujście przez włączony tranzystor. 
 Prąd popłynie ze źródła - z napięcia ujemnego, przez rezystor nr 1 (R1 na obrazku) i przez otwarte złącze kolektor-emiter tranzystora znajdzie ujście w napięciu dodatnim, a więc pominie rezystor nr 2 (R2 na obrazku).
 
-L2 zmieni swój stan na przeciwny - będzie pod napięciem dodatnim, a więc tak jak zachowuje się negator. Linia będzie wtedy podświetlona na czerwono. Linia jest pod napięciem ujemnym ponieważ tranzystor jest włączony i złącze kolektor-emiter tego tranzystora prowadzi do napięcia dodatniego (do ujścia).
+L2 zmieni swój stan na przeciwny - będzie pod napięciem dodatnim, a więc tak jak zachowuje się negator. Linia będzie wtedy podświetlona na czerwono. Linia jest pod napięciem dodatnim ponieważ tranzystor jest włączony i złącze kolektor-emiter tego tranzystora prowadzi do napięcia dodatniego (do ujścia).
 
 ![Circuit preview](/inverter+sziklai.png "Circuit preview.")
 
